@@ -1,0 +1,17 @@
+[
+  {
+    "id": 1,
+    "name": "test-item-1",
+    "description": "baseline item"
+  },
+  {
+    "id": 2,
+    "name": "test-item-2",
+    "description": "edge case description"
+  },
+  {
+    "id": 3,
+    "name": "empty-description",
+    "description": ""
+  }
+]
